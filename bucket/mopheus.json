@@ -1,19 +1,19 @@
 {
-    "version": "2.2.19",
+    "version": "2.2.20",
     "architecture": {
         "64bit": {
-            "url": "https://mopheus.obs.cn-north-4.myhuaweicloud.com/tools/mopheus/v2.2.19/mopheus_v2.2.19_windows_amd64.zip",
+            "url": "https://mopheus.obs.cn-north-4.myhuaweicloud.com/tools/mopheus/v2.2.20/mopheus_v2.2.20_windows_amd64.zip",
             "bin": [
                 "mopheus.exe"
             ],
-            "hash": "915ae40d7405cb2b3b4957181711c35051d3e23321123148244c72e3b0ba4b4c"
+            "hash": "e1c93a9e68c4500cc4de0e5426ab4aa45347a1ccbb030682a3747e4f551c566a"
         },
         "arm64": {
-            "url": "https://mopheus.obs.cn-north-4.myhuaweicloud.com/tools/mopheus/v2.2.19/mopheus_v2.2.19_windows_arm64.zip",
+            "url": "https://mopheus.obs.cn-north-4.myhuaweicloud.com/tools/mopheus/v2.2.20/mopheus_v2.2.20_windows_arm64.zip",
             "bin": [
                 "mopheus.exe"
             ],
-            "hash": "a444581101d4bebfd4510853e9190ff57e63cb44da4b8efbace061060ecd9805"
+            "hash": "20b4090900f0ef4053f30d304163e6ade14072089bab46c5d83e270793fb1dc9"
         }
     },
     "homepage": "https://github.com/enmotech/mopheus",
