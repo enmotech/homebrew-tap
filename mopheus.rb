@@ -5,20 +5,20 @@
 class Mopheus < Formula
   desc "CLI for Mopheus — AI-native ticket management platform with agent orchestration"
   homepage "https://github.com/enmotech/mopheus"
-  version "2.2.22"
+  version "2.2.23"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/enmotech/mopheus/releases/download/v2.2.22/mopheus_v2.2.22_darwin_amd64.tar.gz"
-      sha256 "e4925519debce59520df05db5e9cd7e7174aacab9db2b44eae8bb076dd4855fe"
+      url "https://github.com/enmotech/mopheus/releases/download/v2.2.23/mopheus_v2.2.23_darwin_amd64.tar.gz"
+      sha256 "4ffab15b7a2a3e1bde93d7b15ada6bfb4a7a6be0d7166a689f1d259dcdab0145"
 
       define_method(:install) do
         bin.install "mopheus"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/enmotech/mopheus/releases/download/v2.2.22/mopheus_v2.2.22_darwin_arm64.tar.gz"
-      sha256 "917d10d480b74032c4b3e985542e060863eaa1bf7162a7d507beca5fc5c85f2a"
+      url "https://github.com/enmotech/mopheus/releases/download/v2.2.23/mopheus_v2.2.23_darwin_arm64.tar.gz"
+      sha256 "e5faecc7541cf9f4d9ebba6b1dafa3dc7734f2d2d82325bcadb5bd8cb07ba6e2"
 
       define_method(:install) do
         bin.install "mopheus"
@@ -28,15 +28,15 @@ class Mopheus < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/enmotech/mopheus/releases/download/v2.2.22/mopheus_v2.2.22_linux_amd64.tar.gz"
-      sha256 "720d86e37e64db4fb96b3da1e58f5affadfd4e88069e40eab43af603a397cd17"
+      url "https://github.com/enmotech/mopheus/releases/download/v2.2.23/mopheus_v2.2.23_linux_amd64.tar.gz"
+      sha256 "bdef1171c240c00c1b31444b8720658a5783d3d03e2208b8dd80815b2fcee382"
       define_method(:install) do
         bin.install "mopheus"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/enmotech/mopheus/releases/download/v2.2.22/mopheus_v2.2.22_linux_arm64.tar.gz"
-      sha256 "a36ece2e36b2b8c4b4090db62342cc40dd45fb7b48f06ef44006dedee532fdc5"
+      url "https://github.com/enmotech/mopheus/releases/download/v2.2.23/mopheus_v2.2.23_linux_arm64.tar.gz"
+      sha256 "71c82186265229382dc002979cff860b163637528c8ba9e7dfd230cd308e3d8b"
       define_method(:install) do
         bin.install "mopheus"
       end
